@@ -1,0 +1,49 @@
+{
+  "name": "quill2-delta-html",
+  "version": "1.0.0",
+  "description": "Convert Quill 2 Delta to HTML or plain text. Zero dependencies. Cloudflare Workers safe.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "quill",
+    "quill2",
+    "delta",
+    "html",
+    "converter",
+    "cloudflare-workers",
+    "edge-runtime",
+    "rich-text"
+  ],
+  "author": "mmcintosh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmcintosh/quill2-delta-html.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mmcintosh/quill2-delta-html/issues"
+  },
+  "homepage": "https://github.com/mmcintosh/quill2-delta-html#readme",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}
